@@ -1,5 +1,7 @@
 # 💥 코믹 참참참 아케이드 (Comic Cham-Cham-Cham Arcade)
 
+> **분류**: `개인용` | **공개 여부**: `Public`
+
 90년대 복고풍 레트로 아케이드 감성의 1:1 대전 참참참 게임 엔진입니다.  
 절차적 Web Audio 사운드 합성, 외부 에셋 실시간 핫스왑 레지스트리, Cloudflare Workers(PartyKit) 초저지연 WebSocket 기반 매치메이킹 및 멀티플레이어 룸 세션을 지원합니다.
 
